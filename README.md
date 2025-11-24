@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @Svelte-X-BORODINO
-- 👀 I’m interested in Go
-- 🌱 I’m currently learning React
-- 💞️ I’m looking to collaborate on random ppl from Github
-- 📫 How to reach me: idk
-- 😄 Pronouns: da
-- ⚡ Fun fact: fun fact
+Hi! Its me, Svelte-X-BORODINO
+
+i love Rust, C, ASM
+and im 11 yrs old programmer.
+
+FUN FACT: I can install Arch Linux without archinstall
+FUN FACT NO.2: Xi816 is good man(govntime++ = -EFUCKINSHIT)
 
 <!---
 Svelte-X-BORODINO/Svelte-X-BORODINO is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
