@@ -1,7 +1,7 @@
 Hi! Its me, Svelte-X-BORODINO
 
 i love Rust, C, ASM
-and im 12 yrs old programmer.
+and im 13 yrs old programmer.
 
 FUN FACT: I can install Arch Linux without archinstall
 
